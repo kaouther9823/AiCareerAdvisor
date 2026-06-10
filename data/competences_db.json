@@ -1,0 +1,950 @@
+{
+  "version": "3.0",
+  "familles": [
+    {
+      "id": "tech",
+      "label": "Compétences techniques",
+      "icon": "ti-code",
+      "color": "#7F77DD"
+    },
+    {
+      "id": "tech_front",
+      "label": "Frontend / Web",
+      "icon": "ti-brand-javascript",
+      "color": "#EF9F27"
+    },
+    {
+      "id": "tech_data",
+      "label": "Bases de données",
+      "icon": "ti-database",
+      "color": "#378ADD"
+    },
+    {
+      "id": "mobile",
+      "label": "Développement Mobile",
+      "icon": "ti-device-mobile",
+      "color": "#534AB7"
+    },
+    {
+      "id": "design",
+      "label": "Design & UX/UI",
+      "icon": "ti-palette",
+      "color": "#D4537E"
+    },
+    {
+      "id": "data_ia",
+      "label": "Data & Intelligence Artificielle",
+      "icon": "ti-brain",
+      "color": "#378ADD"
+    },
+    {
+      "id": "outils",
+      "label": "Outils & Plateformes",
+      "icon": "ti-tool",
+      "color": "#5DCAA5"
+    },
+    {
+      "id": "infra",
+      "label": "Infra / Cloud / DevOps",
+      "icon": "ti-server",
+      "color": "#639922"
+    },
+    {
+      "id": "securite",
+      "label": "Cybersécurité",
+      "icon": "ti-shield",
+      "color": "#E24B4A"
+    },
+    {
+      "id": "methodologie",
+      "label": "Méthodes & Gestion de projet",
+      "icon": "ti-layout-kanban",
+      "color": "#EF9F27"
+    },
+    {
+      "id": "redaction",
+      "label": "Rédaction & Communication",
+      "icon": "ti-writing",
+      "color": "#D85A30"
+    },
+    {
+      "id": "metier",
+      "label": "Compétences métier",
+      "icon": "ti-briefcase",
+      "color": "#BA7517"
+    },
+    {
+      "id": "qa_test",
+      "label": "Qualité & Tests",
+      "icon": "ti-checklist",
+      "color": "#0F6E56"
+    },
+    {
+      "id": "langue",
+      "label": "Langues",
+      "icon": "ti-world",
+      "color": "#888780"
+    }
+  ],
+  "competences": [
+    {
+      "id": "python",
+      "label": "Python",
+      "famille": "tech",
+      "description": "Scripting, automatisation, data, ML"
+    },
+    {
+      "id": "java",
+      "label": "Java",
+      "famille": "tech",
+      "description": "Programmation Java, POO, JVM"
+    },
+    {
+      "id": "spring",
+      "label": "Framework Spring",
+      "famille": "tech",
+      "description": "Spring Boot, Spring MVC, REST, JPA"
+    },
+    {
+      "id": "dotnet",
+      "label": ".NET / C#",
+      "famille": "tech",
+      "description": "Développement .NET, ASP.NET, C#"
+    },
+    {
+      "id": "php",
+      "label": "PHP",
+      "famille": "tech",
+      "description": "Développement PHP, Symfony, Laravel"
+    },
+    {
+      "id": "html_css",
+      "label": "HTML5 / CSS3",
+      "famille": "tech_front",
+      "description": "HTML5 sémantique, CSS3, Flexbox, Grid, responsive design"
+    },
+    {
+      "id": "javascript",
+      "label": "JavaScript / TypeScript",
+      "famille": "tech_front",
+      "description": "ES6+, TypeScript, manipulation DOM, async/await, modules"
+    },
+    {
+      "id": "react",
+      "label": "React.js",
+      "famille": "tech_front",
+      "description": "Hooks, Context, Redux, React Router, composants fonctionnels"
+    },
+    {
+      "id": "angular",
+      "label": "Angular / TypeScript",
+      "famille": "tech_front",
+      "description": "Angular CLI, RxJS, NgRx, composants, services, modules"
+    },
+    {
+      "id": "vuejs",
+      "label": "Vue.js",
+      "famille": "tech_front",
+      "description": "Vue 3, Composition API, Pinia, Vuex, Nuxt.js"
+    },
+    {
+      "id": "nodejs",
+      "label": "Node.js",
+      "famille": "tech_front",
+      "description": "Express, API REST Node, npm, event loop, middleware"
+    },
+    {
+      "id": "api_dev",
+      "label": "Développement API",
+      "famille": "tech",
+      "description": "REST, FastAPI, Flask, gestion des endpoints"
+    },
+    {
+      "id": "sql",
+      "label": "SQL",
+      "famille": "tech",
+      "description": "Requêtes, modélisation, optimisation"
+    },
+    {
+      "id": "bdd_sql",
+      "label": "BDD Relationnelles",
+      "famille": "tech_data",
+      "description": "PostgreSQL, MySQL, MariaDB, modélisation, index, transactions"
+    },
+    {
+      "id": "bdd_nosql",
+      "label": "BDD NoSQL",
+      "famille": "tech_data",
+      "description": "MongoDB, Cassandra, Redis, Elasticsearch, DynamoDB"
+    },
+    {
+      "id": "git",
+      "label": "Git",
+      "famille": "tech",
+      "description": "Versioning, branches, merge, PR"
+    },
+    {
+      "id": "mobile",
+      "label": "Dev Mobile (natif)",
+      "famille": "mobile",
+      "description": "Android, iOS, architecture mobile"
+    },
+    {
+      "id": "kotlin",
+      "label": "Kotlin / Android",
+      "famille": "mobile",
+      "description": "Kotlin, Jetpack Compose, Android SDK"
+    },
+    {
+      "id": "flutter",
+      "label": "Flutter / Dart",
+      "famille": "mobile",
+      "description": "Flutter cross-platform, Dart, widgets"
+    },
+    {
+      "id": "ux",
+      "label": "UX / Design Thinking",
+      "famille": "design",
+      "description": "Conception centrée utilisateur, prototypage, wireframes"
+    },
+    {
+      "id": "figma",
+      "label": "Figma",
+      "famille": "design",
+      "description": "Design UI, prototypage interactif, composants"
+    },
+    {
+      "id": "sketch",
+      "label": "Sketch",
+      "famille": "design",
+      "description": "Design UI/UX macOS, symboles, plugins"
+    },
+    {
+      "id": "adobe_xd",
+      "label": "Adobe XD",
+      "famille": "design",
+      "description": "Prototypage, design system, interactions"
+    },
+    {
+      "id": "photoshop",
+      "label": "Photoshop / Illustrator",
+      "famille": "design",
+      "description": "Retouche photo, création graphique, assets visuels"
+    },
+    {
+      "id": "ml",
+      "label": "Machine Learning",
+      "famille": "data_ia",
+      "description": "Modèles supervisés et non supervisés"
+    },
+    {
+      "id": "dl",
+      "label": "Deep Learning",
+      "famille": "data_ia",
+      "description": "Réseaux de neurones, CNN, RNN, Transformers"
+    },
+    {
+      "id": "nlp",
+      "label": "NLP / Traitement du langage",
+      "famille": "data_ia",
+      "description": "LLMs, extraction d'information, chatbots"
+    },
+    {
+      "id": "stats",
+      "label": "Statistiques",
+      "famille": "data_ia",
+      "description": "Probabilités, tests d'hypothèses, régression"
+    },
+    {
+      "id": "feature_eng",
+      "label": "Feature Engineering",
+      "famille": "data_ia",
+      "description": "Sélection, transformation, création de variables"
+    },
+    {
+      "id": "data_viz",
+      "label": "Data Visualisation",
+      "famille": "data_ia",
+      "description": "Représentation graphique, storytelling data"
+    },
+    {
+      "id": "etl",
+      "label": "ETL / Pipelines de données",
+      "famille": "data_ia",
+      "description": "Ingestion, transformation, chargement"
+    },
+    {
+      "id": "optim",
+      "label": "Optimisation / Algorithmique",
+      "famille": "data_ia",
+      "description": "Complexité, algorithmes, recherche opérationnelle"
+    },
+    {
+      "id": "spark",
+      "label": "Apache Spark",
+      "famille": "data_ia",
+      "description": "Traitement distribué de données massives"
+    },
+    {
+      "id": "sklearn",
+      "label": "Scikit-learn",
+      "famille": "outils",
+      "description": "Bibliothèque ML Python, pipelines"
+    },
+    {
+      "id": "pytorch",
+      "label": "PyTorch",
+      "famille": "outils",
+      "description": "Framework deep learning, autograd, CUDA"
+    },
+    {
+      "id": "tensorflow",
+      "label": "TensorFlow / Keras",
+      "famille": "outils",
+      "description": "Framework DL Google, Keras API, déploiement"
+    },
+    {
+      "id": "huggingface",
+      "label": "Hugging Face / LLMs",
+      "famille": "outils",
+      "description": "Modèles pré-entraînés, fine-tuning, transformers"
+    },
+    {
+      "id": "airflow",
+      "label": "Airflow / Prefect",
+      "famille": "outils",
+      "description": "Orchestration de workflows de données"
+    },
+    {
+      "id": "tableau",
+      "label": "Tableau / Power BI",
+      "famille": "outils",
+      "description": "Outils de BI et visualisation"
+    },
+    {
+      "id": "jira",
+      "label": "Jira / Confluence",
+      "famille": "outils",
+      "description": "Gestion de projet et documentation collaborative"
+    },
+    {
+      "id": "mlflow",
+      "label": "MLflow / W&B",
+      "famille": "outils",
+      "description": "Tracking d'expériences ML, MLOps, versioning"
+    },
+    {
+      "id": "selenium",
+      "label": "Selenium / Cypress",
+      "famille": "outils",
+      "description": "Automatisation des tests fonctionnels"
+    },
+    {
+      "id": "docker",
+      "label": "Docker",
+      "famille": "infra",
+      "description": "Conteneurisation d'applications"
+    },
+    {
+      "id": "kubernetes",
+      "label": "Kubernetes",
+      "famille": "infra",
+      "description": "Orchestration de conteneurs, Helm, pods"
+    },
+    {
+      "id": "cloud",
+      "label": "Cloud (AWS/GCP/Azure)",
+      "famille": "infra",
+      "description": "Services cloud, déploiement, scalabilité"
+    },
+    {
+      "id": "cicd",
+      "label": "CI/CD",
+      "famille": "infra",
+      "description": "Jenkins, GitHub Actions, GitLab CI, pipelines"
+    },
+    {
+      "id": "linux",
+      "label": "Linux / Système",
+      "famille": "infra",
+      "description": "Administration Linux, bash, scripts système"
+    },
+    {
+      "id": "security",
+      "label": "Cybersécurité",
+      "famille": "securite",
+      "description": "Sécurité offensive/défensive, OWASP, vulnérabilités"
+    },
+    {
+      "id": "network",
+      "label": "Réseaux / Protocoles",
+      "famille": "securite",
+      "description": "TCP/IP, DNS, VPN, firewalls, routage"
+    },
+    {
+      "id": "siem",
+      "label": "SIEM / SOC",
+      "famille": "securite",
+      "description": "Splunk, QRadar, analyse de logs, détection incidents"
+    },
+    {
+      "id": "agile",
+      "label": "Agilité / Scrum",
+      "famille": "methodologie",
+      "description": "Sprints, cérémonies, rôles Scrum"
+    },
+    {
+      "id": "pm",
+      "label": "Gestion de projet",
+      "famille": "methodologie",
+      "description": "Planification, suivi, livrables, risques"
+    },
+    {
+      "id": "autonomy",
+      "label": "Autonomie / Rigueur",
+      "famille": "methodologie",
+      "description": "Organisation personnelle, fiabilité"
+    },
+    {
+      "id": "teamwork",
+      "label": "Travail en équipe",
+      "famille": "methodologie",
+      "description": "Collaboration, écoute, co-construction"
+    },
+    {
+      "id": "curiosity",
+      "label": "Curiosité / Veille techno",
+      "famille": "methodologie",
+      "description": "Suivi des tendances, apprentissage continu"
+    },
+    {
+      "id": "redaction",
+      "label": "Rédaction technique",
+      "famille": "redaction",
+      "description": "Documentation, README, guides utilisateurs"
+    },
+    {
+      "id": "spec",
+      "label": "Rédaction de spécifications",
+      "famille": "redaction",
+      "description": "Cahiers des charges, user stories, BRD/FRD"
+    },
+    {
+      "id": "comm",
+      "label": "Communication orale",
+      "famille": "redaction",
+      "description": "Présentations, réunions, vulgarisation"
+    },
+    {
+      "id": "pedagogy",
+      "label": "Pédagogie / Formation",
+      "famille": "redaction",
+      "description": "Transmission de savoir, supports de formation"
+    },
+    {
+      "id": "business",
+      "label": "Sens du métier / Business",
+      "famille": "metier",
+      "description": "Compréhension des enjeux business et sectoriels"
+    },
+    {
+      "id": "test_meth",
+      "label": "Méthodes de test",
+      "famille": "qa_test",
+      "description": "Plans de test, cas de test, recette, régression"
+    },
+    {
+      "id": "fr",
+      "label": "Français",
+      "famille": "langue",
+      "description": "Langue maternelle ou courante"
+    },
+    {
+      "id": "en",
+      "label": "Anglais",
+      "famille": "langue",
+      "description": "Technique, professionnel, documentation"
+    },
+    {
+      "id": "ar",
+      "label": "Arabe",
+      "famille": "langue",
+      "description": "Langue additionnelle"
+    },
+    {
+      "id": "es",
+      "label": "Espagnol",
+      "famille": "langue",
+      "description": "Langue additionnelle"
+    }
+  ],
+  "profils": [
+    {
+      "id": "fullstack_dev",
+      "name": "Développeur Full Stack",
+      "categorie": "Dev",
+      "desc": "Maîtrise le front-end et le back-end. Conçoit une application de bout en bout avec Java/Spring + frameworks JS modernes.",
+      "ameliorations": {
+        "docker": "Conteneurisez vos apps avec Docker pour des environnements cohérents dev/prod.",
+        "cicd": "Un pipeline CI/CD (GitHub Actions, GitLab CI) fiabilise vos livraisons en continu.",
+        "bdd": "Approfondissez la modélisation BDD et l'optimisation SQL (index, N+1, cache)."
+      },
+      "poids": {
+        "java": 3,
+        "spring": 3,
+        "api_dev": 3,
+        "sql": 2,
+        "git": 3,
+        "docker": 2,
+        "cicd": 2,
+        "agile": 3,
+        "autonomy": 2,
+        "teamwork": 2,
+        "en": 2,
+        "test_meth": 1,
+        "html_css": 3,
+        "javascript": 3,
+        "react": 2,
+        "angular": 2,
+        "vuejs": 1,
+        "nodejs": 2,
+        "bdd_sql": 2,
+        "bdd_nosql": 1
+      }
+    },
+    {
+      "id": "backend_dev",
+      "name": "Développeur Backend (Java/.NET/PHP)",
+      "categorie": "Dev",
+      "desc": "Conçoit la logique serveur, les APIs et les bases de données. Expert des frameworks backend (Spring, .NET, Symfony).",
+      "ameliorations": {
+        "docker": "Docker + CI/CD automatise vos déploiements et garantit la reproductibilité.",
+        "test_meth": "Les tests unitaires et d'intégration (JUnit, NUnit) sont indispensables en prod.",
+        "cloud": "La maîtrise d'un provider cloud (AWS/Azure) ouvre des opportunités senior."
+      },
+      "poids": {
+        "java": 3,
+        "spring": 3,
+        "dotnet": 3,
+        "php": 3,
+        "api_dev": 3,
+        "sql": 3,
+        "git": 3,
+        "docker": 2,
+        "cicd": 3,
+        "test_meth": 3,
+        "autonomy": 3,
+        "redaction": 1,
+        "en": 2,
+        "bdd_sql": 3,
+        "bdd_nosql": 2
+      }
+    },
+    {
+      "id": "frontend_dev",
+      "name": "Développeur Frontend",
+      "categorie": "Dev",
+      "desc": "Développe les interfaces utilisateur avec les frameworks JS modernes (React, Angular, Vue). Soigne l'expérience utilisateur et la qualité du code.",
+      "ameliorations": {
+        "test_meth": "Les tests E2E (Cypress) et unitaires (Jest) sont attendus sur les projets sérieux.",
+        "cicd": "Intégrez build et tests automatisés dans un pipeline pour fiabiliser vos livraisons.",
+        "ux": "Comprendre les bases de l'UX rend vos interfaces plus intuitives et accessibles."
+      },
+      "poids": {
+        "git": 3,
+        "api_dev": 2,
+        "agile": 2,
+        "test_meth": 2,
+        "spec": 2,
+        "comm": 3,
+        "curiosity": 3,
+        "teamwork": 2,
+        "autonomy": 2,
+        "en": 2,
+        "html_css": 3,
+        "javascript": 3,
+        "react": 3,
+        "angular": 2,
+        "vuejs": 2,
+        "nodejs": 1
+      }
+    },
+    {
+      "id": "mobile_dev",
+      "name": "Développeur Mobile",
+      "categorie": "Dev",
+      "desc": "Développe des applications mobiles natives (Kotlin/Android) ou cross-platform (Flutter). Maîtrise les contraintes UX mobile et les stores.",
+      "ameliorations": {
+        "flutter": "Flutter (cross-platform) double votre marché — iOS + Android avec une seule codebase.",
+        "api_dev": "Toute app mobile consomme des APIs REST — maîtrisez Retrofit, Dio ou Axios.",
+        "test_meth": "Les tests UI mobiles (Espresso, Flutter Test) sont peu maîtrisés et très valorisés."
+      },
+      "poids": {
+        "mobile": 3,
+        "kotlin": 3,
+        "flutter": 3,
+        "api_dev": 3,
+        "git": 3,
+        "ux": 2,
+        "test_meth": 2,
+        "agile": 2,
+        "curiosity": 3,
+        "autonomy": 3,
+        "en": 2,
+        "teamwork": 1
+      }
+    },
+    {
+      "id": "qa_engineer",
+      "name": "Testeur / QA Engineer",
+      "categorie": "Dev",
+      "desc": "Garantit la qualité logicielle. Conçoit les plans de test, automatise les tests fonctionnels et gère les anomalies.",
+      "ameliorations": {
+        "selenium": "Selenium ou Cypress pour automatiser les tests fonctionnels — compétence clé QA.",
+        "python": "Python (pytest) permet d'écrire des scripts de test puissants et maintenables.",
+        "api_dev": "Tester des APIs (Postman, REST Assured) est une compétence QA très recherchée."
+      },
+      "poids": {
+        "test_meth": 3,
+        "selenium": 3,
+        "jira": 3,
+        "spec": 3,
+        "redaction": 3,
+        "api_dev": 2,
+        "sql": 2,
+        "git": 2,
+        "cicd": 2,
+        "agile": 2,
+        "comm": 2,
+        "python": 1,
+        "autonomy": 2,
+        "fr": 2,
+        "en": 2
+      }
+    },
+    {
+      "id": "ux_ui_designer",
+      "name": "UX/UI Designer",
+      "categorie": "Dev",
+      "desc": "Conçoit des interfaces intuitives et esthétiques. Maîtrise les outils de design (Figma, Adobe XD) et les méthodes UX (personas, wireframes, tests utilisateurs).",
+      "ameliorations": {
+        "figma": "Figma est le standard du marché — maîtrisez les composants, auto-layout et prototypes.",
+        "spec": "Rédiger des specs fonctionnelles claires facilite la collaboration avec les devs.",
+        "agile": "Travailler en Agile avec les équipes dev est incontournable en entreprise."
+      },
+      "poids": {
+        "figma": 3,
+        "sketch": 3,
+        "adobe_xd": 3,
+        "photoshop": 3,
+        "ux": 3,
+        "comm": 3,
+        "spec": 2,
+        "curiosity": 3,
+        "pedagogy": 2,
+        "agile": 2,
+        "teamwork": 3,
+        "fr": 2,
+        "en": 2,
+        "business": 1,
+        "html_css": 2,
+        "javascript": 1
+      }
+    },
+    {
+      "id": "data_analyst",
+      "name": "Data Analyst / BI",
+      "categorie": "Data",
+      "desc": "Analyse les données et restitue des insights business. Crée des tableaux de bord et rapports pour aider les décideurs.",
+      "ameliorations": {
+        "tableau": "Maîtrisez Tableau ou Power BI pour créer des dashboards percutants et interactifs.",
+        "python": "Python (pandas, matplotlib, seaborn) automatise vos analyses répétitives.",
+        "stats": "Les tests statistiques (A/B test, régression) renforcent la rigueur de vos analyses."
+      },
+      "poids": {
+        "sql": 3,
+        "python": 2,
+        "stats": 2,
+        "data_viz": 3,
+        "tableau": 3,
+        "business": 3,
+        "comm": 3,
+        "redaction": 2,
+        "pm": 2,
+        "teamwork": 3,
+        "pedagogy": 2,
+        "en": 1,
+        "bdd_sql": 2,
+        "bdd_nosql": 1
+      }
+    },
+    {
+      "id": "data_engineer",
+      "name": "Data Engineer",
+      "categorie": "Data",
+      "desc": "Conçoit et maintient les pipelines de données. Garant de la qualité et disponibilité des données pour les équipes Data/IA.",
+      "ameliorations": {
+        "spark": "Apache Spark est le standard du traitement distribué — priorité absolue.",
+        "airflow": "Airflow ou Prefect orchestrent vos pipelines et fiabilisent les flux de données.",
+        "cloud": "Les architectures Lakehouse (Delta Lake, BigQuery) reposent toutes sur le cloud."
+      },
+      "poids": {
+        "python": 3,
+        "sql": 3,
+        "spark": 3,
+        "cloud": 3,
+        "docker": 3,
+        "git": 2,
+        "cicd": 2,
+        "etl": 3,
+        "airflow": 3,
+        "kubernetes": 2,
+        "autonomy": 3,
+        "en": 2,
+        "bdd_sql": 3,
+        "bdd_nosql": 3
+      }
+    },
+    {
+      "id": "data_scientist",
+      "name": "Data Scientist / ML Engineer",
+      "categorie": "Data",
+      "desc": "Modélise et prédit des phénomènes à partir de données. Maîtrise ML, statistiques et industrialisation des modèles.",
+      "ameliorations": {
+        "mlflow": "MLflow est essentiel pour tracker vos expériences et versionner vos modèles.",
+        "cloud": "La maîtrise d'un provider cloud est incontournable pour déployer vos modèles.",
+        "tensorflow": "TensorFlow/Keras complète PyTorch pour le déploiement production (TF Serving)."
+      },
+      "poids": {
+        "python": 3,
+        "ml": 3,
+        "dl": 2,
+        "stats": 3,
+        "feature_eng": 3,
+        "sklearn": 3,
+        "pytorch": 2,
+        "tensorflow": 2,
+        "data_viz": 2,
+        "mlflow": 2,
+        "optim": 3,
+        "curiosity": 3,
+        "autonomy": 2,
+        "en": 2,
+        "sql": 1
+      }
+    },
+    {
+      "id": "nlp_ai_engineer",
+      "name": "NLP / IA Générative Engineer",
+      "categorie": "Data",
+      "desc": "Spécialiste du traitement du langage et des LLMs. Fine-tune et déploie des modèles de langage (GPT, LLaMA, Mistral).",
+      "ameliorations": {
+        "huggingface": "Hugging Face est le hub incontournable — maîtrisez l'API, le fine-tuning et PEFT.",
+        "api_dev": "Exposer un modèle LLM via une API REST (FastAPI) est très demandé en prod.",
+        "docker": "Conteneurisez vos modèles NLP pour des déploiements reproductibles et scalables."
+      },
+      "poids": {
+        "python": 3,
+        "nlp": 3,
+        "dl": 3,
+        "pytorch": 3,
+        "huggingface": 3,
+        "tensorflow": 2,
+        "ml": 2,
+        "api_dev": 2,
+        "docker": 2,
+        "curiosity": 3,
+        "optim": 2,
+        "en": 3,
+        "cloud": 1,
+        "redaction": 2
+      }
+    },
+    {
+      "id": "devops_engineer",
+      "name": "Ingénieur DevOps / Cloud",
+      "categorie": "Infra",
+      "desc": "Automatise et fiabilise les pipelines de livraison. Gère l'infrastructure cloud et les plateformes de déploiement.",
+      "ameliorations": {
+        "kubernetes": "Kubernetes est le standard de l'orchestration — certifiez-vous (CKA/CKAD).",
+        "cloud": "Approfondissez les services managés (EKS, GKE) et l'IaC (Terraform, Pulumi).",
+        "python": "Python est indispensable pour l'automatisation (scripts, Ansible, outils internes)."
+      },
+      "poids": {
+        "docker": 3,
+        "kubernetes": 3,
+        "cloud": 3,
+        "cicd": 3,
+        "git": 3,
+        "linux": 3,
+        "python": 2,
+        "autonomy": 3,
+        "teamwork": 2,
+        "redaction": 2,
+        "en": 2,
+        "bdd_sql": 1,
+        "bdd_nosql": 1
+      }
+    },
+    {
+      "id": "soc_analyst",
+      "name": "Analyste SOC / Cybersécurité",
+      "categorie": "Infra",
+      "desc": "Surveille et protège les systèmes d'information. Analyse les alertes de sécurité, détecte les incidents et coordonne la réponse.",
+      "ameliorations": {
+        "siem": "Maîtrisez Splunk ou QRadar — c'est le cœur du métier d'analyste SOC.",
+        "security": "Les certifications (CompTIA Security+, CEH) accélèrent l'accès aux postes sécu.",
+        "python": "Python pour automatiser l'analyse de logs et créer des scripts de détection."
+      },
+      "poids": {
+        "linux": 3,
+        "security": 3,
+        "network": 3,
+        "siem": 3,
+        "python": 2,
+        "redaction": 3,
+        "comm": 2,
+        "autonomy": 3,
+        "curiosity": 3,
+        "en": 3,
+        "teamwork": 2,
+        "git": 1
+      }
+    },
+    {
+      "id": "product_owner",
+      "name": "Product Owner / MOA",
+      "categorie": "Métier",
+      "desc": "Définit la vision produit et représente les besoins métier. Rédige les specs, priorise le backlog et valide les livrables.",
+      "ameliorations": {
+        "spec": "La rédaction de specs fonctionnelles (BRD, user stories) est votre cœur de métier.",
+        "data_viz": "Savoir lire et présenter des KPIs produit est clé pour le pilotage et les COPIL.",
+        "sql": "Une connaissance SQL basique vous rend autonome pour valider les données métier."
+      },
+      "poids": {
+        "agile": 3,
+        "pm": 3,
+        "jira": 3,
+        "spec": 3,
+        "redaction": 3,
+        "comm": 3,
+        "business": 3,
+        "ux": 1,
+        "teamwork": 3,
+        "pedagogy": 3,
+        "fr": 3,
+        "en": 2,
+        "data_viz": 1
+      }
+    }
+  ],
+  "radarDimensions": [
+    {
+      "label": "Prog./Tech",
+      "skills": [
+        "python",
+        "java",
+        "sql",
+        "api_dev",
+        "html_css"
+      ]
+    },
+    {
+      "label": "ML/IA",
+      "skills": [
+        "ml",
+        "dl",
+        "nlp",
+        "optim",
+        "feature_eng"
+      ]
+    },
+    {
+      "label": "Data/Viz",
+      "skills": [
+        "stats",
+        "data_viz",
+        "etl",
+        "spark",
+        "tableau"
+      ]
+    },
+    {
+      "label": "Outils ML",
+      "skills": [
+        "sklearn",
+        "pytorch",
+        "tensorflow",
+        "huggingface",
+        "mlflow"
+      ]
+    },
+    {
+      "label": "Infra/Cloud",
+      "skills": [
+        "cloud",
+        "docker",
+        "kubernetes",
+        "cicd",
+        "linux"
+      ]
+    },
+    {
+      "label": "Design/UX",
+      "skills": [
+        "ux",
+        "figma",
+        "adobe_xd",
+        "photoshop",
+        "html_css"
+      ]
+    },
+    {
+      "label": "Mobile",
+      "skills": [
+        "mobile",
+        "kotlin",
+        "flutter",
+        "api_dev",
+        "ux"
+      ]
+    },
+    {
+      "label": "Rédaction",
+      "skills": [
+        "redaction",
+        "spec",
+        "pedagogy",
+        "comm"
+      ]
+    },
+    {
+      "label": "Projet/Métier",
+      "skills": [
+        "pm",
+        "agile",
+        "business",
+        "jira"
+      ]
+    },
+    {
+      "label": "Sécu/Réseaux",
+      "skills": [
+        "security",
+        "siem",
+        "network",
+        "linux"
+      ]
+    },
+    {
+      "label": "Frontend",
+      "skills": [
+        "html_css",
+        "javascript",
+        "react",
+        "angular",
+        "nodejs"
+      ]
+    }
+  ]
+}

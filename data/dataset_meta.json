@@ -1,0 +1,183 @@
+{
+  "version": "v3",
+  "n_samples": 199997,
+  "n_skills": 65,
+  "n_classes": 13,
+  "feature_cols_skills": [
+    "skill_python",
+    "skill_java",
+    "skill_spring",
+    "skill_dotnet",
+    "skill_php",
+    "skill_html_css",
+    "skill_javascript",
+    "skill_react",
+    "skill_angular",
+    "skill_vuejs",
+    "skill_nodejs",
+    "skill_api_dev",
+    "skill_sql",
+    "skill_bdd_sql",
+    "skill_bdd_nosql",
+    "skill_git",
+    "skill_mobile",
+    "skill_kotlin",
+    "skill_flutter",
+    "skill_ux",
+    "skill_figma",
+    "skill_sketch",
+    "skill_adobe_xd",
+    "skill_photoshop",
+    "skill_ml",
+    "skill_dl",
+    "skill_nlp",
+    "skill_stats",
+    "skill_feature_eng",
+    "skill_data_viz",
+    "skill_etl",
+    "skill_optim",
+    "skill_spark",
+    "skill_sklearn",
+    "skill_pytorch",
+    "skill_tensorflow",
+    "skill_huggingface",
+    "skill_airflow",
+    "skill_tableau",
+    "skill_jira",
+    "skill_mlflow",
+    "skill_selenium",
+    "skill_docker",
+    "skill_kubernetes",
+    "skill_cloud",
+    "skill_cicd",
+    "skill_linux",
+    "skill_security",
+    "skill_network",
+    "skill_siem",
+    "skill_agile",
+    "skill_pm",
+    "skill_autonomy",
+    "skill_teamwork",
+    "skill_curiosity",
+    "skill_redaction",
+    "skill_spec",
+    "skill_comm",
+    "skill_pedagogy",
+    "skill_business",
+    "skill_test_meth",
+    "skill_fr",
+    "skill_en",
+    "skill_ar",
+    "skill_es"
+  ],
+  "extra_features": [
+    "niveau_enc",
+    "objectif_enc",
+    "nb_competences",
+    "gap_critique",
+    "gap_total",
+    "gap_partial"
+  ],
+  "ctx_scales": [
+    3.0,
+    3.0,
+    65.0,
+    15.0,
+    15.0,
+    15.0
+  ],
+  "profil_labels": [
+    "fullstack_dev",
+    "backend_dev",
+    "frontend_dev",
+    "mobile_dev",
+    "qa_engineer",
+    "ux_ui_designer",
+    "data_analyst",
+    "data_engineer",
+    "data_scientist",
+    "nlp_ai_engineer",
+    "devops_engineer",
+    "soc_analyst",
+    "product_owner"
+  ],
+  "objectifs": [
+    "Identifier mon orientation professionnelle",
+    "Valider un choix de specialisation",
+    "Preparer un entretien ou une candidature",
+    "Construire mon plan de formation"
+  ],
+  "niveaux": [
+    "Etudiant en cours",
+    "Jeune diplome (< 1 an)",
+    "Junior (1-2 ans)",
+    "Junior (2-3 ans)"
+  ],
+  "objectif_enc": {
+    "Identifier mon orientation professionnelle": 0,
+    "Valider un choix de specialisation": 1,
+    "Preparer un entretien ou une candidature": 2,
+    "Construire mon plan de formation": 3
+  },
+  "niveau_enc": {
+    "Etudiant en cours": 0,
+    "Jeune diplome (< 1 an)": 1,
+    "Junior (1-2 ans)": 2,
+    "Junior (2-3 ans)": 3
+  },
+  "distribution": {
+    "frontend_dev": 22032,
+    "product_owner": 18360,
+    "fullstack_dev": 18256,
+    "nlp_ai_engineer": 14597,
+    "ux_ui_designer": 14527,
+    "data_engineer": 14522,
+    "backend_dev": 14521,
+    "devops_engineer": 14516,
+    "data_analyst": 14511,
+    "mobile_dev": 14509,
+    "data_scientist": 14441,
+    "qa_engineer": 14436,
+    "soc_analyst": 10769
+  },
+  "generation_params": {
+    "seed": 42,
+    "n_per_profile": 10769,
+    "n_mixed": 7500,
+    "noise_prob": 0.35,
+    "mixed_pairs": [
+      [
+        "fullstack_dev",
+        "backend_dev"
+      ],
+      [
+        "fullstack_dev",
+        "frontend_dev"
+      ],
+      [
+        "frontend_dev",
+        "mobile_dev"
+      ],
+      [
+        "data_engineer",
+        "devops_engineer"
+      ],
+      [
+        "data_analyst",
+        "product_owner"
+      ],
+      [
+        "data_scientist",
+        "nlp_ai_engineer"
+      ],
+      [
+        "frontend_dev",
+        "ux_ui_designer"
+      ],
+      [
+        "qa_engineer",
+        "product_owner"
+      ]
+    ]
+  }
+}
